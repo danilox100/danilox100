@@ -18,7 +18,7 @@
 Sou desenvolvedor full stack e gosto de construir aplicações completas: interface em React, API em Node.js, banco de dados e deploy no ar.
 
 - 🔌 Crio APIs REST com autenticação JWT, validação e banco relacional ou NoSQL
-- 🎨 Desenvolvo interfaces responsivas com React, TypeScript e styled-components
+- 🎨 Desenvolvo interfaces responsivas com React, TypeScript, styled-components e tailwind
 - ☁️ Publico meus projetos (Vercel, Render, Supabase, MongoDB Atlas)
 - 🎯 Em busca da minha primeira oportunidade na área de desenvolvimento
 
