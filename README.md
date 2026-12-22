@@ -33,7 +33,7 @@ Sou desenvolvedor full stack e gosto de construir aplicações completas: interf
 **Back-end**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastify,prisma,sequelize" />
+ <img src="https://skillicons.dev/icons?i=nodejs,express,ts,prisma,sequelize" />
 </p>
 
 **Banco de dados**
