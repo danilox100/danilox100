@@ -8,6 +8,9 @@
   <a href="https://www.linkedin.com/in/danilo-nascimento-silva">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="URL-DO-PORTFOLIO">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
   <a href="mailto:nascimentod792@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -34,6 +37,7 @@ Sou desenvolvedor full stack e gosto de construir aplicações completas: interf
 
 <p>
  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,prisma,sequelize" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
 </p>
 
 **Banco de dados**
