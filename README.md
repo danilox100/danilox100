@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/danilo-nascimento-silva">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="URL-DO-PORTFOLIO">
+  <a href="https://portifolio-three-alpha-62.vercel.app">
   <img src="https://img.shields.io/badge/Portf%C3%B3lio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
   <a href="mailto:nascimentod792@gmail.com">
@@ -72,7 +72,7 @@ Aplicação de gerenciamento financeiro com interface e API separadas.
 Gera links curtos e redireciona para a URL original.
 
 - **Stack:** React, Vite, Node.js, Express, MongoDB (Mongoose)
-- **Deploy:** [adicione aqui o link do projeto no ar]
+- **Deploy:** https://encurtadorurl-frontend.vercel.app/
 
 ### 👤 Cadastro de Usuários
 Sistema de cadastro com front-end e API próprios.
