@@ -52,6 +52,13 @@ Sou desenvolvedor full stack e gosto de construir aplicações completas: interf
   <img src="https://skillicons.dev/icons?i=git,github,vscode,expo" />
 </p>
 
+## 📊 GitHub
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=danilox100&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilox100&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
 ## 📌 Projetos em destaque
 
 ### 🍔 Dev Burguer
@@ -88,13 +95,6 @@ Agendamento online com login de clientes e barbeiros, cadastro de serviços e ho
 
 ### 🎮 Projetos menores em JavaScript
 [Jokenpô](https://github.com/danilox100/Jokenpo) · [DevSorteio](https://github.com/danilox100/DevSorteio) · [Gerador de Senhas](https://github.com/danilox100/password-generate) · [Conversor de Moedas](https://github.com/danilox100/Conversor-de-moedas) · [Relógio Digital e Analógico](https://github.com/danilox100/clocks-digital-analogic) · [Cronômetro](https://github.com/danilox100/projeto-cronometro)
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=danilox100&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilox100&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ## 🌱 Atualmente
 
